@@ -1,0 +1,38 @@
+# Source files
+src/
+tests/
+examples/
+
+# Configuration files
+tsconfig.json
+tsup.config.ts
+.eslintrc.json
+.prettierrc
+vitest.config.ts
+
+# Git
+.git/
+.gitignore
+.github/
+
+# Node
+node_modules/
+
+# Editor
+.idea
+.vscode
+*.swp
+*.swo
+
+# Tests and coverage
+coverage/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Misc
+.DS_Store
+.env
+.env.*
+*.log
